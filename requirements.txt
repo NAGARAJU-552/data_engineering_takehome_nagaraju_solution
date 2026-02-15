@@ -1,0 +1,10 @@
+# Data Engineering Assessment - NYC Jobs
+# IMPORTANT: PySpark requires Python 3.8-3.12. Python 3.14 is not yet supported.
+# Use Python 3.11 or 3.12 for best compatibility.
+
+pyspark>=3.5.0
+findspark>=2.0.0
+matplotlib>=3.5.0
+pandas>=1.5.0
+jupyter>=1.0.0
+nbconvert>=7.0.0
